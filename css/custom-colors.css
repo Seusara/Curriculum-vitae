@@ -1,0 +1,265 @@
+/* 
+ * Colores personalizados para Aaron Interian Perez
+ * Paleta: Azul oscuro profesional + Turquesa/Verde azulado
+ */
+
+:root {
+  /* Nueva paleta de colores personalizada */
+  --color-primary: #2C3E50;        /* Azul oscuro profesional */
+  --color-primary-light: #34495E;  /* Azul oscuro claro */
+  --color-secondary: #16A085;      /* Turquesa/Verde azulado */
+  --color-secondary-light: #1ABC9C; /* Turquesa claro */
+  --color-accent: #3498DB;         /* Azul brillante para acentos */
+  --color-dark: #1A252F;           /* Casi negro azulado */
+  
+  /* Sobrescribir variables de Bootstrap */
+  --bs-primary: #2C3E50;
+  --bs-primary-rgb: 44, 62, 80;
+  --bs-secondary: #16A085;
+  --bs-secondary-rgb: 22, 160, 133;
+  --bs-info: #3498DB;
+  --bs-info-rgb: 52, 152, 219;
+  --bs-link-color: #2C3E50;
+  --bs-link-hover-color: #16A085;
+}
+
+/* Textos con gradiente personalizado */
+.text-gradient {
+  background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gradiente primario a secundario */
+.bg-gradient-primary-to-secondary {
+  background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%) !important;
+}
+
+/* Botones personalizados */
+.btn-primary {
+  background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1A252F 0%, #2C3E50 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+.btn-outline-dark,
+.btn-outline-primary {
+  border-color: #2C3E50;
+  color: #2C3E50;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-primary:hover {
+  background-color: #2C3E50;
+  border-color: #2C3E50;
+  color: white;
+}
+
+/* Colores de texto */
+.text-primary {
+  color: #2C3E50 !important;
+}
+
+.text-secondary {
+  color: #16A085 !important;
+}
+
+.text-info {
+  color: #3498DB !important;
+}
+
+/* Badges personalizados */
+.badge.bg-gradient-primary-to-secondary {
+  background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+}
+
+.bg-primary {
+  background-color: #2C3E50 !important;
+}
+
+.bg-secondary {
+  background-color: #16A085 !important;
+}
+
+.bg-info {
+  background-color: #3498DB !important;
+}
+
+/* Feature icons */
+.feature {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3rem;
+  width: 3rem;
+  font-size: 1.5rem;
+}
+
+.feature.bg-primary {
+  background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%) !important;
+}
+
+/* Profile section con nuevos colores */
+.profile {
+  position: relative;
+  border-radius: 50%;
+  overflow: visible;
+}
+
+.profile.bg-gradient-primary-to-secondary {
+  background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+}
+
+/* Navbar personalizada */
+.navbar-brand {
+  font-weight: 700;
+}
+
+.navbar-brand .text-primary {
+  color: #2C3E50 !important;
+}
+
+.nav-link {
+  color: #2C3E50 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #16A085 !important;
+}
+
+/* Cards con sombra mejorada */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(44, 62, 80, 0.15) !important;
+}
+
+/* Background light con toque de color */
+.bg-light {
+  background-color: #F8F9FA !important;
+}
+
+/* Footer */
+footer a {
+  color: #2C3E50;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #16A085;
+  text-decoration: none;
+}
+
+/* Botones de social media */
+a.text-gradient:hover {
+  opacity: 0.8;
+}
+
+/* Alert personalizado */
+.alert-info {
+  background-color: rgba(52, 152, 219, 0.1);
+  border-color: #3498DB;
+  color: #2C3E50;
+}
+
+/* Mejoras para la sección de habilidades */
+.bg-light.rounded-4 {
+  background-color: #F8F9FA !important;
+  transition: background-color 0.3s ease;
+}
+
+.bg-light.rounded-4:hover {
+  background-color: #E9ECEF !important;
+}
+
+/* Dots decorativos con nuevo color */
+.dots-1 svg path,
+.dots-2 svg path {
+  fill: #16A085;
+  opacity: 0.15;
+}
+
+/* Animación para elementos interactivos */
+.certification-card,
+.card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Border radius personalizados */
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
+/* Download button específico */
+.download-btn {
+  background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  background: linear-gradient(135deg, #16A085 0%, #1ABC9C 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(22, 160, 133, 0.4);
+}
+
+/* Mejoras para badges */
+.badge {
+  font-weight: 600;
+  padding: 0.5em 1em;
+}
+
+.badge.bg-info {
+  background-color: #3498DB !important;
+}
+
+/* Hover effects para links */
+a {
+  transition: all 0.3s ease;
+}
+
+/* Project cards */
+.overflow-hidden img {
+  transition: transform 0.5s ease;
+}
+
+.overflow-hidden:hover img {
+  transform: scale(1.05);
+}
+
+/* Contact form focus */
+.form-control:focus {
+  border-color: #16A085;
+  box-shadow: 0 0 0 0.25rem rgba(22, 160, 133, 0.25);
+}
+
+/* Mejoras de accesibilidad */
+.btn:focus,
+.nav-link:focus {
+  outline: 2px solid #16A085;
+  outline-offset: 2px;
+}
+
+/* Media queries para responsive */
+@media (max-width: 768px) {
+  .text-gradient {
+    font-size: 2rem;
+  }
+  
+  .feature {
+    height: 2.5rem;
+    width: 2.5rem;
+    font-size: 1.25rem;
+  }
+}

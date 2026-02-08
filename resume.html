@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Currículum de Aaron Interian Perez - Estudiante de Desarrollo de Software" />
+        <meta name="author" content="Aaron Interian Perez" />
+        <title>Currículum - Aaron Interian Perez</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Custom Google font-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+        <!-- Bootstrap icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Custom colors CSS -->
+        <link href="css/custom-colors.css" rel="stylesheet" />
+        <style>
+            /* Estilos para la galería de certificaciones */
+            .certification-card {
+                cursor: pointer;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .certification-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(44, 62, 80, 0.2) !important;
+            }
+            .certification-img-container {
+                width: 100%;
+                height: 200px;
+                border-radius: 8px;
+                overflow: hidden;
+                background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+            }
+            .certification-img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+            .certification-placeholder {
+                color: white;
+                font-size: 4rem;
+                opacity: 0.9;
+            }
+            .certification-badge {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                background: rgba(255,255,255,0.9);
+                padding: 5px 10px;
+                border-radius: 20px;
+                font-size: 0.75rem;
+                font-weight: bold;
+                color: #2C3E50;
+            }
+            
+            /* Modal para ver certificaciones en grande */
+            .modal-backdrop-custom {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0,0,0,0.9);
+                z-index: 9999;
+                justify-content: center;
+                align-items: center;
+                animation: fadeIn 0.3s ease;
+            }
+            .modal-backdrop-custom.show {
+                display: flex;
+            }
+            .modal-content-custom {
+                max-width: 90%;
+                max-height: 90%;
+                position: relative;
+                animation: zoomIn 0.3s ease;
+            }
+            .modal-content-custom img {
+                max-width: 100%;
+                max-height: 90vh;
+                border-radius: 8px;
+                box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+            }
+            .modal-close {
+                position: absolute;
+                top: -40px;
+                right: 0;
+                color: white;
+                font-size: 40px;
+                cursor: pointer;
+                background: none;
+                border: none;
+                padding: 0;
+                line-height: 1;
+                transition: color 0.3s ease;
+            }
+            .modal-close:hover {
+                color: #16A085;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+            @keyframes zoomIn {
+                from { transform: scale(0.8); opacity: 0; }
+                to { transform: scale(1); opacity: 1; }
+            }
+            
+            /* Estilo para el botón de descarga mejorado */
+            .download-btn {
+                background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%);
+                border: none;
+                transition: all 0.3s ease;
+            }
+            .download-btn:hover {
+                background: linear-gradient(135deg, #16A085 0%, #1ABC9C 100%);
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(22, 160, 133, 0.4);
+            }
+        </style>
+    </head>
+    <body class="d-flex flex-column h-100 bg-light">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+                <div class="container px-5">
+                    <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Aaron Interian Perez</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="resume.html">Currículum</a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- Page Content-->
+            <div class="container px-5 my-5">
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Currículum</span></h1>
+                </div>
+                <div class="row gx-5 justify-content-center">
+                    <div class="col-lg-11 col-xl-9 col-xxl-8">
+                        <!-- Experience Section-->
+                        <section>
+                            <div class="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-3">
+                                <h2 class="text-primary fw-bolder mb-0">Experiencia Profesional</h2>
+                                <!-- Download resume button-->
+                                <a class="btn download-btn text-white px-4 py-3" href="assets/curriculum.pdf" download="CV_Aaron_Interian.pdf">
+                                    <div class="d-inline-block bi bi-download me-2"></div>
+                                    Descargar PDF
+                                </a>
+                            </div>
+                            <!-- Experience Card 1-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-primary fw-bolder mb-2">Enero 2023 - Junio 2024</div>
+                                                <div class="small fw-bolder">Auxiliar Administrativo</div>
+                                                <div class="small text-muted">Universidad Iberoamericana Tijuana</div>
+                                                <div class="small text-muted">Tijuana, Baja California</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-8"><div>Apoyo técnico en presentaciones académicas, manejo de audio y asistencia con proyectores en aulas. Atención a profesores y estudiantes, brindando información y orientación sobre actividades académicas. Gestión en recepción: impresión de credenciales, control de accesos y apoyo en trámites administrativos. Colaboración en tareas administrativas básicas, asegurando un servicio eficiente y oportuno.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Education Section-->
+                        <section>
+                            <h2 class="text-secondary fw-bolder mb-4">Formación Académica</h2>
+                            <!-- Education Card 1-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <div class="row align-items-center gx-5">
+                                        <div class="col text-center text-lg-start mb-4 mb-lg-0">
+                                            <div class="bg-light p-4 rounded-4">
+                                                <div class="text-secondary fw-bolder mb-2">2023 - Presente</div>
+                                                <div class="mb-2">
+                                                    <div class="small fw-bolder">Universidad</div>
+                                                    <div class="small text-muted">Lerdo, Durango</div>
+                                                </div>
+                                                <div class="fst-italic">
+                                                    <div class="small text-muted">Ingeniería</div>
+                                                    <div class="small text-muted">Desarrollo de Software</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-8"><div>Cursando Ingeniería en Desarrollo de Software con enfoque en tecnologías web modernas, programación orientada a objetos, bases de datos y metodologías ágiles de desarrollo. Horario escolar: 7:00 a.m. – 3:00 p.m.</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Certifications Section-->
+                        <section>
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h2 class="text-info fw-bolder mb-0">Certificaciones</h2>
+                                <span class="badge bg-info text-white">2 Certificados</span>
+                            </div>
+                            <div class="row g-4 mb-5">
+                                <!-- Certification 1 -->
+                                <div class="col-md-6">
+                                    <div class="card certification-card shadow border-0 rounded-4 h-100" onclick="openModal('cert1')">
+                                        <div class="card-body p-4">
+                                            <div class="mb-3">
+                                                <div class="certification-img-container" id="cert1-container">
+                                                    <!-- Placeholder mientras no hayas subido la imagen -->
+                                                    <i class="bi bi-award-fill certification-placeholder"></i>
+                                                    <div class="certification-badge">CONAPRED</div>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex align-items-start">
+                                                <div class="bg-light p-3 rounded-3 me-3">
+                                                    <i class="bi bi-award-fill text-primary fs-3"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <div class="fw-bolder mb-1">El ABC de la igualdad y la no discriminación</div>
+                                                    <div class="small text-muted mb-2">CONAPRED</div>
+                                                    <div class="small text-primary">
+                                                        <i class="bi bi-zoom-in me-1"></i>Click para ampliar
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Certification 2 -->
+                                <div class="col-md-6">
+                                    <div class="card certification-card shadow border-0 rounded-4 h-100" onclick="openModal('cert2')">
+                                        <div class="card-body p-4">
+                                            <div class="mb-3">
+                                                <div class="certification-img-container" id="cert2-container" style="background: linear-gradient(135deg, #3498DB 0%, #16A085 100%);">
+                                                    <!-- Placeholder mientras no hayas subido la imagen -->
+                                                    <i class="bi bi-award-fill certification-placeholder"></i>
+                                                    <div class="certification-badge">CONAPRED</div>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex align-items-start">
+                                                <div class="bg-light p-3 rounded-3 me-3">
+                                                    <i class="bi bi-award-fill text-primary fs-3"></i>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <div class="fw-bolder mb-1">Discapacidades, neurodivergencias y justicia social</div>
+                                                    <div class="small text-muted mb-2">CONAPRED - Por la no discriminación</div>
+                                                    <div class="small text-primary">
+                                                        <i class="bi bi-zoom-in me-1"></i>Click para ampliar
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="alert alert-info" role="alert">
+                                <i class="bi bi-info-circle me-2"></i>
+                                <strong>Nota:</strong> El diseño fue tomado como referencia <code> y </code> adaptado <code> con </code> fines <code> academicos </code>
+                            </div>
+                        </section>
+                        
+                        <!-- Divider-->
+                        <div class="pb-5"></div>
+                        <!-- Skills Section-->
+                        <section>
+                            <!-- Skillset Card-->
+                            <div class="card shadow border-0 rounded-4 mb-5">
+                                <div class="card-body p-5">
+                                    <!-- Professional skills list-->
+                                    <div class="mb-5">
+                                        <div class="d-flex align-items-center mb-4">
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-tools"></i></div>
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Habilidades Profesionales</span></h3>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Aprendizaje Rápido</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Responsabilidad y Puntualidad</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Buena Comunicación</div></div>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Trabajo en Equipo</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Organización del Tiempo</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Resolución de Problemas</div></div>
+                                        </div>
+                                    </div>
+                                    <!-- Languages list-->
+                                    <div class="mb-0">
+                                        <div class="d-flex align-items-center mb-4">
+                                            <div class="feature bg-primary bg-gradient-primary-to-secondary text-white rounded-3 me-3"><i class="bi bi-code-slash"></i></div>
+                                            <h3 class="fw-bolder mb-0"><span class="text-gradient d-inline">Habilidades Técnicas</span></h3>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">HTML5</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">CSS3</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">JavaScript</div></div>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3 mb-4">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Software de Oficina</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Herramientas Digitales</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Git & GitHub</div></div>
+                                        </div>
+                                        <div class="row row-cols-1 row-cols-md-3">
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Inglés B1</div></div>
+                                            <div class="col mb-4 mb-md-0"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Automatización de Procesos</div></div>
+                                            <div class="col"><div class="d-flex align-items-center bg-light rounded-4 p-3 h-100">Soporte Técnico</div></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Modal para ver certificaciones -->
+        <div id="certModal" class="modal-backdrop-custom" onclick="closeModal()">
+            <div class="modal-content-custom" onclick="event.stopPropagation()">
+                <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">&times;</button>
+                <div id="modalContent"></div>
+            </div>
+        </div>
+        
+        <!-- Footer-->
+        <footer class="bg-white py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; Aaron Interian Perez 2026</div></div>
+                    <div class="col-auto">
+                        <a class="small" href="index.html">Inicio</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="projects.html">Proyectos</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="contact.html">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        
+        <!-- Script para cargar imágenes y modal -->
+        <script>
+            // Intentar cargar las imágenes reales
+            function tryLoadImage(certId, imagePath) {
+                const img = new Image();
+                img.onload = function() {
+                    const container = document.getElementById(certId + '-container');
+                    container.innerHTML = '<img src="' + imagePath + '" alt="Certificación" class="certification-img">';
+                };
+                img.onerror = function() {
+                    // Si falla, mantener el placeholder
+                    console.log('Imagen no encontrada: ' + imagePath);
+                };
+                img.src = imagePath;
+            }
+            
+            // Intentar cargar las imágenes al cargar la página
+            window.addEventListener('DOMContentLoaded', function() {
+                tryLoadImage('cert1', 'assets/constancia1.png');
+                tryLoadImage('cert2', 'assets/constancia2.png');
+            });
+            
+            function openModal(certId) {
+                const modal = document.getElementById('certModal');
+                const modalContent = document.getElementById('modalContent');
+                
+                // Intentar mostrar la imagen real o el placeholder
+                if (certId === 'cert1') {
+                    const img = new Image();
+                    img.onload = function() {
+                        modalContent.innerHTML = '<img src="assets/constancia1.png" alt="Certificación CONAPRED 1">';
+                    };
+                    img.onerror = function() {
+                        modalContent.innerHTML = `
+                            <div style="background: linear-gradient(135deg, #2C3E50 0%, #16A085 100%); padding: 100px; border-radius: 8px; text-align: center; color: white;">
+                                <i class="bi bi-award-fill" style="font-size: 6rem; opacity: 0.9;"></i>
+                                <h3 class="mt-4">El ABC de la igualdad y la no discriminación</h3>
+                                <p>CONAPRED</p>
+                                <small style="opacity: 0.8;">Coloca constancia1.png en la carpeta assets/ para ver la imagen real</small>
+                            </div>
+                        `;
+                    };
+                    img.src = 'assets/constancia1.png';
+                } else if (certId === 'cert2') {
+                    const img = new Image();
+                    img.onload = function() {
+                        modalContent.innerHTML = '<img src="assets/constancia2.png" alt="Certificación CONAPRED 2">';
+                    };
+                    img.onerror = function() {
+                        modalContent.innerHTML = `
+                            <div style="background: linear-gradient(135deg, #3498DB 0%, #16A085 100%); padding: 100px; border-radius: 8px; text-align: center; color: white;">
+                                <i class="bi bi-award-fill" style="font-size: 6rem; opacity: 0.9;"></i>
+                                <h3 class="mt-4">Discapacidades, neurodivergencias y justicia social</h3>
+                                <p>CONAPRED</p>
+                                <small style="opacity: 0.8;">Coloca constancia2.png en la carpeta assets/ para ver la imagen real</small>
+                            </div>
+                        `;
+                    };
+                    img.src = 'assets/constancia2.png';
+                }
+                
+                modal.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeModal() {
+                const modal = document.getElementById('certModal');
+                modal.classList.remove('show');
+                document.body.style.overflow = 'auto';
+            }
+            
+            // Cerrar con tecla ESC
+            document.addEventListener('keydown', function(event) {
+                if (event.key === 'Escape') {
+                    closeModal();
+                }
+            });
+        </script>
+    </body>
+</html>
